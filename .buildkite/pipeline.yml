@@ -1,4 +1,4 @@
-# ci-smoke convention, kept: fpc-isolated agents run with no-command-eval, so  # guard:allow BK pipeline keyword, not a repo reference
+# Shared CI convention, kept: fpc-isolated agents run with no-command-eval, so
 # every step's command is exactly one checked-in script path, no arguments.
 # Retry follows the wave-ci invariant (templates/_lib/step.mjs): automatic  # guard:allow test invariant and image name
 # retry on agent loss only, explicit manual block. Pipeline-level timeouts are
